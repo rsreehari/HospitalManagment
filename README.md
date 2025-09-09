@@ -243,7 +243,7 @@ Having issues? Create an [issue](https://github.com/yourusername/hospital-manage
 *Perfect for college projects, learning Java with databases, and understanding healthcare management systems!*
 ```
 
-Just copy this entire text and paste it into your `README.md` file on GitHub. It will render perfectly with all the formatting, tables, code blocks, and emojis!
+
 
 [1](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
 [2](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
@@ -255,3 +255,4 @@ Just copy this entire text and paste it into your `README.md` file on GitHub. It
 [8](https://stackoverflow.com/questions/47344571/how-to-draw-checkbox-or-tick-mark-in-github-markdown-table)
 [9](https://github.com/squidfunk/mkdocs-material/discussions/6658)
 [10](https://blog.eidinger.info/master-github-markdown-tables-with-multi-line-code-blocks)
+
